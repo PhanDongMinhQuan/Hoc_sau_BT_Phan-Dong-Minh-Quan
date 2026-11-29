@@ -1,0 +1,16 @@
+{
+  "model": "MNIST_CNN",
+  "params": 1817610,
+  "epochs": 15,
+  "epochs_keras": 30,
+  "train_size": 60000,
+  "test_size": 10000,
+  "test_loss": 0.05217263695355505,
+  "test_acc": 0.9828,
+  "keras_reference_acc": 0.9884,
+  "seconds": 4669.176369667053,
+  "notebook": "MNIST_CNN",
+  "torch": "2.14.0+cpu",
+  "threads": 4,
+  "finished": "2026-11-29 21:22:24"
+}

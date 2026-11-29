@@ -1,0 +1,20 @@
+{
+  "model": "MNIST_CNN_LSTM",
+  "params": 1747073,
+  "keras_params": 1747073,
+  "epochs": 10,
+  "epochs_keras": 30,
+  "train_size": 12000,
+  "test_size": 2000,
+  "train_size_keras": 60000,
+  "test_size_keras": 10000,
+  "test_mae": 3.166637031555176,
+  "exact_round_acc": 0.11900000274181366,
+  "keras_reference_mae": 0.6502,
+  "seconds": 2537.9463815689087,
+  "seconds_per_epoch": 253.79348130226134,
+  "notebook": "MNIST_CNN_LSTM",
+  "torch": "2.14.0+cpu",
+  "threads": 5,
+  "finished": "2026-11-29 21:43:42"
+}

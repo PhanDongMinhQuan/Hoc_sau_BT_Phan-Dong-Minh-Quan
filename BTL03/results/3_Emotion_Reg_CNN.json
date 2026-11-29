@@ -1,0 +1,18 @@
+{
+  "model": "Emotion_CNN",
+  "params": 19028287,
+  "epochs": 4,
+  "epochs_keras": 15,
+  "train_size": 28709,
+  "test_size": 3589,
+  "test_loss": 1.3554454337059205,
+  "test_acc": 0.4906659236597663,
+  "macro_f1": 0.38821969920622934,
+  "keras_reference_acc": 0.5954,
+  "seconds": 3560.7914278507233,
+  "seconds_per_epoch": 890.1965621113777,
+  "notebook": "3_Emotion_Reg_CNN",
+  "torch": "2.14.0+cpu",
+  "threads": 5,
+  "finished": "2026-11-29 20:43:54"
+}

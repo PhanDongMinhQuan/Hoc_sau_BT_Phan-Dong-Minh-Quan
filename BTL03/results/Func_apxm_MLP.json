@@ -1,0 +1,13 @@
+{
+  "model": "GaussMLP",
+  "params_B16": 65,
+  "runs": 36,
+  "best_test_mse": 0.0013590679736807942,
+  "test_mse_A800": 0.00689521711319685,
+  "seconds": 32.66501593589783,
+  "epochs_note": "Đúng như bản gốc: A 100..1000, B 8..512, C 10..190",
+  "notebook": "Func_apxm_MLP",
+  "torch": "2.14.0+cpu",
+  "threads": 4,
+  "finished": "2026-11-29 19:43:35"
+}

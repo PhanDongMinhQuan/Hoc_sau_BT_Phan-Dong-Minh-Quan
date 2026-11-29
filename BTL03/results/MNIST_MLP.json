@@ -1,0 +1,16 @@
+{
+  "model": "MNIST_MLP",
+  "params": 669706,
+  "epochs": 30,
+  "epochs_keras": 30,
+  "train_size": 60000,
+  "test_size": 10000,
+  "test_loss": 0.11895344063043595,
+  "test_acc": 0.9628,
+  "keras_reference_acc": 0.9648,
+  "seconds": 719.9408223628998,
+  "notebook": "MNIST_MLP",
+  "torch": "2.14.0+cpu",
+  "threads": 4,
+  "finished": "2026-11-29 19:55:46"
+}

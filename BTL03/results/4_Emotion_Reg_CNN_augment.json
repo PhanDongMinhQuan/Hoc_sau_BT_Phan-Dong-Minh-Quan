@@ -1,0 +1,19 @@
+{
+  "model": "Emotion_CNN + augmentation",
+  "params": 19028287,
+  "epochs": 2,
+  "epochs_keras": "100 (EarlyStopping dừng ở 57)",
+  "train_size": 28709,
+  "test_size": 3589,
+  "test_loss": 1.859426784329376,
+  "test_acc": 0.24937308442878273,
+  "macro_f1": 0.05799092121852417,
+  "keras_reference_acc": 0.6163,
+  "seconds": 1772.2144529819489,
+  "seconds_per_epoch": 886.1054074764252,
+  "early_stopped": null,
+  "notebook": "4_Emotion_Reg_CNN_augment",
+  "torch": "2.14.0+cpu",
+  "threads": 5,
+  "finished": "2026-11-29 21:15:13"
+}

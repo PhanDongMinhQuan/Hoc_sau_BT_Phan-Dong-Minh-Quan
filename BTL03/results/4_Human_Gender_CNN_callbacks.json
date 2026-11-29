@@ -1,0 +1,22 @@
+{
+  "model": "Gender_CNN",
+  "params": 4063570,
+  "keras_params": 4063570,
+  "data_available": true,
+  "epochs": 10,
+  "best_epoch": 10,
+  "epochs_keras": "100000 (EarlyStopping dừng ở 32)",
+  "train_size": 11938,
+  "test_size": 5968,
+  "test_loss": 0.4285193662541162,
+  "test_acc": 0.8295911528150134,
+  "macro_f1": 0.6768543342269884,
+  "early_stopped": null,
+  "final_lr": 0.001,
+  "keras_reference_acc": 0.8773,
+  "seconds": 1271.7532076835632,
+  "notebook": "4_Human_Gender_CNN_callbacks",
+  "torch": "2.14.0+cpu",
+  "threads": 8,
+  "finished": "2026-11-29 23:01:03"
+}

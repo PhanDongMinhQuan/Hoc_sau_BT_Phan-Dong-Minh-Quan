@@ -1,0 +1,19 @@
+{
+  "model": "CarConv (FCN)",
+  "params": 83367,
+  "keras_params": 83367,
+  "epochs": 5,
+  "epochs_keras": 5,
+  "train_size": 12432,
+  "test_size": 5328,
+  "test_mse": 0.05021640652785072,
+  "test_acc_keras_rule": 0.9615240231290594,
+  "test_acc_sign": 0.9866741895675659,
+  "keras_reference_acc": 0.9523,
+  "seconds": 248.3409821987152,
+  "heatmap_cells_over_099": 81,
+  "notebook": "2_obj_detection",
+  "torch": "2.14.0+cpu",
+  "threads": 4,
+  "finished": "2026-11-29 20:01:17"
+}

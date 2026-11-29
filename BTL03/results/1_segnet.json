@@ -1,0 +1,19 @@
+{
+  "model": "SegNet",
+  "params": 29442325,
+  "keras_params": 29458211,
+  "epochs": 3,
+  "epochs_keras": 15,
+  "train_size": 2450,
+  "test_size": 1050,
+  "test_loss": 0.8928072344689142,
+  "test_pixel_acc": 0.7851443675003821,
+  "miou": 0.5339385874943625,
+  "keras_reference_acc": 0.7732,
+  "seconds": 4348.6466426849365,
+  "seconds_per_epoch": 1449.5430432955425,
+  "notebook": "1_segnet",
+  "torch": "2.14.0+cpu",
+  "threads": 5,
+  "finished": "2026-11-29 21:00:45"
+}
