@@ -28,3 +28,6 @@
    - [Bài làm PDF](./M01/M01%20-%20BatchGD_Regression_PhanDongMinhQuan_3123580038.pdf) và [Google Docs](https://docs.google.com/document/d/1P5tnzNkHDJ-wFKO5m-78rE2ytfHmG9ofh4m2MsUyuKk/edit?usp=sharing).
 6. **[M02](./M02/)**: Bài Mock MLP.
    - [Bài làm PDF](./M02/M02%20-%20Mock_MLP_PhanDongMinhQuan_3123580038.pdf) và [Google Docs](https://docs.google.com/document/d/1iE4udXONn4wtkZirOwL2WBH_ObA9b6Khz-jR5rgbxw4/edit?usp=sharing).
+7. **[BTL03](./BTL03/)** — Bài tập lớn cá nhân của Phan Đồng Minh Quân. Chuyển 13 notebook của học phần từ Keras sang PyTorch.
+   - [Notebook](./BTL03/notebooks/), [hướng dẫn chạy](./BTL03/README.md), [báo cáo PDF](./BTL03/BaoCao_BTL03_Keras_sang_PyTorch.pdf) và [nhật ký thực nghiệm](./BTL03/BTL03_Ke_hoach_va_Nhat_ky.xlsx).
+   - [Tải bản ZIP đã nộp](./BTL03_KerasSangPyTorch_PhanDongMinhQuan_3123580038.zip).
