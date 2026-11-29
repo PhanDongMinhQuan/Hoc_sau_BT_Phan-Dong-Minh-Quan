@@ -1,0 +1,13 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+scikit-image
+jupyter
+nbformat
+nbclient
+openpyxl
+python-docx
